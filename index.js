@@ -8,7 +8,7 @@ app.use(bodyParser.json());
 app.use(cors());
 app.use(express.static("public"));
 
-const uri = "mongodb+srv://ngk:ngk@cluster0.6s1plde.mongodb.net/?appName=Cluster0"; // replace this
+const uri = process.env.MONGO_URI;
 
 const client = new MongoClient(uri);
 
